@@ -1,0 +1,76 @@
+Question,Answer
+What is Artificial Intelligence?,Artificial Intelligence is the simulation of human intelligence in machines that can learn reason and solve problems.
+What is Machine Learning?,Machine Learning is a branch of AI that enables computers to learn patterns from data without being explicitly programmed.
+What is Deep Learning?,Deep Learning is a subset of Machine Learning that uses multi-layer neural networks to learn complex patterns.
+What is Data Science?,Data Science is the field of extracting knowledge and insights from structured and unstructured data.
+What is NLP?,Natural Language Processing enables computers to understand process and generate human language.
+What is Computer Vision?,Computer Vision enables machines to interpret and understand images and videos.
+What is supervised learning?,Supervised learning trains a model using labeled data.
+What is unsupervised learning?,Unsupervised learning finds hidden patterns in unlabeled data.
+What is reinforcement learning?,Reinforcement learning teaches an agent by rewarding desired actions and penalizing undesired ones.
+What is a dataset?,A dataset is a collection of data used for training validating and testing machine learning models.
+What is training data?,Training data is used to teach a machine learning model.
+What is testing data?,Testing data evaluates how well a trained model performs on unseen data.
+What is validation data?,Validation data helps tune model parameters during training.
+What is overfitting?,Overfitting occurs when a model memorizes the training data and performs poorly on new data.
+What is underfitting?,Underfitting occurs when a model is too simple to capture important patterns.
+What is a feature?,A feature is an input variable used to make predictions.
+What is a label?,A label is the correct output value that a model learns to predict.
+What is feature engineering?,Feature engineering is the process of creating or selecting useful input features.
+What is a neural network?,A neural network is a computational model inspired by the human brain.
+What is an activation function?,An activation function determines whether a neuron should be activated.
+What is ReLU?,ReLU is an activation function that returns zero for negative inputs and the input value for positive inputs.
+What is sigmoid?,Sigmoid is an activation function that outputs values between zero and one.
+What is softmax?,Softmax converts model outputs into probability values.
+What is an epoch?,An epoch is one complete pass through the entire training dataset.
+What is batch size?,Batch size is the number of samples processed before updating model weights.
+What is gradient descent?,Gradient descent is an optimization algorithm used to minimize model error.
+What is a learning rate?,The learning rate controls how much model parameters are updated during training.
+What is PyTorch?,PyTorch is an open-source deep learning framework widely used for research and production.
+What is TensorFlow?,TensorFlow is an open-source framework developed by Google for machine learning.
+What is Scikit-learn?,Scikit-learn is a Python library for traditional machine learning algorithms.
+What is Pandas?,Pandas is a Python library used for data manipulation and analysis.
+What is NumPy?,NumPy provides efficient numerical computing using multidimensional arrays.
+What is Matplotlib?,Matplotlib is a Python library used for data visualization.
+What is OpenCV?,OpenCV is a library for computer vision and image processing.
+What is YOLO?,YOLO is a real-time object detection algorithm that detects multiple objects in a single pass.
+What is object detection?,Object detection identifies and locates objects within an image or video.
+What is object tracking?,Object tracking follows detected objects across multiple video frames.
+What is image classification?,Image classification predicts the category of an image.
+What is semantic segmentation?,Semantic segmentation classifies every pixel in an image into a category.
+What is transfer learning?,Transfer learning reuses a pretrained model for a new task.
+What is fine tuning?,Fine tuning adapts a pretrained model by continuing training on a new dataset.
+What is Hugging Face?,Hugging Face provides pretrained transformer models and NLP tools.
+What is BERT?,BERT is a transformer model designed for understanding language context.
+What is GPT?,GPT is a transformer model designed for text generation and language understanding.
+What is a transformer?,A transformer is a neural network architecture based on self-attention mechanisms.
+What is an embedding?,An embedding is a numerical vector representation of text images or other data.
+What is cosine similarity?,Cosine similarity measures the similarity between two vectors.
+What is semantic search?,Semantic search retrieves results based on meaning rather than exact keywords.
+What is a chatbot?,A chatbot is a software application that interacts with users using natural language.
+What is a large language model?,A large language model is trained on massive amounts of text to understand and generate language.
+What is RAG?,Retrieval-Augmented Generation combines retrieval of relevant information with language generation.
+What is model inference?,Inference is the process of using a trained model to make predictions.
+What is precision?,Precision measures the proportion of positive predictions that are correct.
+What is recall?,Recall measures the proportion of actual positives correctly identified.
+What is accuracy?,Accuracy is the percentage of correct predictions made by a model.
+What is the F1 score?,The F1 score is the harmonic mean of precision and recall.
+What is confusion matrix?,A confusion matrix summarizes prediction performance using actual and predicted classes.
+What is cross validation?,Cross validation evaluates model performance using multiple train-test splits.
+What is hyperparameter tuning?,Hyperparameter tuning searches for the best model settings.
+What is model deployment?,Model deployment makes a trained model available for real-world use.
+What is Streamlit?,Streamlit is a Python framework for building data science web applications.
+What is Flask?,Flask is a lightweight Python web framework.
+What is FastAPI?,FastAPI is a modern Python framework for building APIs.
+What is cloud computing?,Cloud computing provides computing resources over the internet.
+What is edge AI?,Edge AI runs AI models directly on local devices instead of the cloud.
+What is explainable AI?,Explainable AI helps humans understand AI model decisions.
+What is bias in AI?,Bias occurs when AI systems produce unfair or prejudiced outcomes.
+Why is data preprocessing important?,Data preprocessing improves data quality before model training.
+Why is normalization used?,Normalization scales features to improve model performance.
+What is data augmentation?,Data augmentation creates additional training samples by modifying existing data.
+What is inference time?,Inference time is the time required for a model to produce a prediction.
+How can I start learning AI?,Start with Python mathematics machine learning fundamentals and practice building projects.
+Which programming language is best for AI?,Python is the most popular programming language for Artificial Intelligence and Machine Learning.
+What are the prerequisites for Machine Learning?,Basic Python linear algebra calculus probability and statistics are recommended.
+How can I improve my AI skills?,Practice by building projects reading research papers and participating in competitions like Kaggle.
